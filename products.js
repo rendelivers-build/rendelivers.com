@@ -1621,11 +1621,11 @@ const PRODUCTS = [
     id: "aff-redwing-steetoe",
     section: "safety",
     sub: "BOOTS",
-    name: "WORX by Red Wing Shoes Men's 5432 8 in. Steel Toe Work Boot",
-    tagline: "Ren's pick: Red Wing bloodline, GORE-TEX waterproofing, insulated. The boot that outlasts the job.",
-    price: "Add to cart to check price",
-    img: "assets/aff-redwing-steetoe.jpg",
-    url: "https://www.amazon.com/dp/B0016PACT2?tag=rendelivers-20"
+    name: "Carhartt Footwear CMW8200 8-Inch Bison Waterproof Work Boot",
+    tagline: "Ren's pick: 8-inch bison leather, waterproof, built Carhartt-tough. The boot that outlasts the job.",
+    price: "$149.99",
+    img: "https://m.media-amazon.com/images/I/61zLQsa1TrL._AC_US1400_.jpg",
+    url: "https://www.amazon.com/dp/B007D1XKEM?tag=rendelivers-20"
   },
   {
     id: "aff-thorogood-steetoe",
@@ -1800,16 +1800,7 @@ const PRODUCTS = [
     img: "assets/aff-klein-rt210.jpg",
     url: "https://www.amazon.com/dp/B01AKX8L0M?tag=rendelivers-20"
   },
-  {
-    id: "aff-klein-fishtape-50",
-    section: "electrical",
-    sub: "FISHING",
-    name: "Klein Tools 56001 50 ft. Steel Fish Tape",
-    tagline: "Ren's pick: 50 feet of spring steel with laser-etched markings. Pulls wire through anything.",
-    price: "See options",
-    img: "assets/aff-klein-fishtape-50.jpg",
-    url: "https://www.amazon.com/dp/B0026TA6RK?tag=rendelivers-20"
-  },
+
   {
     id: "aff-klein-glowrod-30",
     section: "electrical",
@@ -2121,16 +2112,7 @@ const PRODUCTS = [
     img: "assets/aff-drywall-milwaukee-2866-20.png",
     url: "https://www.amazon.com/dp/B01M1UQ7NJ?tag=rendelivers-20"
   },
-  {
-    id: "aff-drywall-dewalt-dcs551b",
-    section: "drywall",
-    sub: "CUT-OUT",
-    name: "DEWALT 20V MAX Drywall Cut-Out Tool, Bare (DCS551B)",
-    tagline: "Ren's pick: 26,000 RPM of 'oops, there's the outlet box.' Cuts holes faster than you can mark them.",
-    price: "Add to cart to check price",
-    img: "assets/aff-drywall-dewalt-dcs551b.jpg",
-    url: "https://www.amazon.com/dp/B00KYNW7MC?tag=rendelivers-20"
-  },
+
   {
     id: "aff-drywall-milwaukee-2627-20",
     section: "drywall",
@@ -2267,7 +2249,7 @@ const PRODUCTS = [
     sub: "MOWERS",
     name: "Husqvarna Z254 (54\") 24HP Briggs Zero Turn Lawn Mower",
     tagline: "54 inches of 'your neighbor's jealousy.' Sit down, grab the sticks, and mow like you own the subdivision.",
-    price: "Add to cart to check price",
+    price: "$3,599.00",
     img: "assets/aff-lawn-husqvarna-z254.jpg",
     url: "https://www.amazon.com/dp/B0F5CM5NCP?tag=rendelivers-20"
   },
@@ -2277,7 +2259,7 @@ const PRODUCTS = [
     sub: "MOWERS",
     name: "Ariens IKON (52\") 23HP Kawasaki Zero Turn Mower",
     tagline: "Kawasaki heart, 52-inch appetite. This thing eats lawns the way you eat gas-station burritos.",
-    price: "Add to cart to check price",
+    price: "$3,899.99",
     img: "assets/aff-lawn-ariens-ikon.jpg",
     url: "https://www.amazon.com/dp/B0BVSQ13DL?tag=rendelivers-20"
   },
@@ -2287,7 +2269,7 @@ const PRODUCTS = [
     sub: "MOWERS",
     name: "Ariens IKON Onyx (52\") 23HP Kawasaki Zero Turn Mower",
     tagline: "The murder-black IKON. Looks mean, cuts meaner. Your grass just filed a restraining order.",
-    price: "Add to cart to check price",
+    price: "$4,499.00",
     img: "assets/aff-lawn-ariens-ikon-onyx.jpg",
     url: "https://www.amazon.com/dp/B0C956GVSB?tag=rendelivers-20"
   },
@@ -2297,7 +2279,7 @@ const PRODUCTS = [
     sub: "TRIMMERS",
     name: "ECHO SRM-225 21.2cc Straight Shaft String Trimmer",
     tagline: "The weed eater every pro crew has zip-tied to the trailer. Starts easy, runs forever, takes abuse like a champ.",
-    price: "Add to cart to check price",
+    price: "$279.99",
     img: "assets/aff-lawn-echo-srm225.jpg",
     url: "https://www.amazon.com/dp/B005UPNR5A?tag=rendelivers-20"
   },
@@ -2337,7 +2319,7 @@ const PRODUCTS = [
     sub: "BLOWERS",
     name: "ECHO PB-580T 58.2cc Backpack Blower with Tube Throttle",
     tagline: "510 CFM of leaf-eviction notice. Strap it on, point the tube, and watch the whole yard relocate.",
-    price: "Add to cart to check price",
+    price: "$449.00",
     img: "assets/aff-lawn-echo-pb580t.jpg",
     url: "https://www.amazon.com/dp/B01LWEHD5J?tag=rendelivers-20"
   },
@@ -2427,7 +2409,7 @@ const PRODUCTS = [
     sub: "THATCHERS",
     name: "Billy Goat PR550H Power Rake Dethatcher, 20in, Honda",
     tagline: "Ren's pick: the self-propelled power rake — flails pull thatch out by the roots, 20in passes.",
-    price: "currently unavailable",
+    price: "$2,375.00",
     img: "assets/aff-lawn-billygoat-pr550.jpg",
     url: "https://www.amazon.com/dp/B0048NN4X0?tag=rendelivers-20"
   },
@@ -2437,7 +2419,7 @@ const PRODUCTS = [
     sub: "AERATORS",
     name: "Billy Goat PL1800V PLUGR Reciprocating Aerator, 18in",
     tagline: "Ren's pick: reciprocating tines punch cores without the drum-aerator wrestling match.",
-    price: "currently unavailable",
+    price: "$3,900.00",
     img: "assets/aff-lawn-billygoat-pl1800.jpg",
     url: "https://www.amazon.com/dp/B01HOHGD9S?tag=rendelivers-20"
   },
@@ -2717,7 +2699,7 @@ const PRODUCTS = [
     sub: "COLD WEATHER",
     name: "M12 Heated Jacket Kit, Black",
     tagline: "The battery coat you asked for — M12 powers heat zones in chest and back, up to 6 hours per charge.",
-    price: "currently unavailable",
+    price: "$199.00",
     img: "assets/aff-apparel-milwaukee-m12-jacket.jpg",
     url: "https://www.amazon.com/dp/B09HR2WL7J?tag=rendelivers-20"
   },
@@ -2737,7 +2719,7 @@ const PRODUCTS = [
     sub: "COLD WEATHER",
     name: "M12 Heated AXIS Vest Kit, Black",
     tagline: "Heated vest that layers under anything — quick-heat elements, ripstop that won\'t tear on rebar.",
-    price: "currently unavailable",
+    price: "$199.99",
     img: "assets/aff-apparel-milwaukee-m12-vest.jpg",
     url: "https://www.amazon.com/dp/B0CMRMYZFK?tag=rendelivers-20"
   },
@@ -2905,11 +2887,11 @@ const PRODUCTS = [
     id: "aff-apparel-boot-redwing",
     section: "apparel",
     sub: "COLD WEATHER",
-    name: "WORX by Red Wing Shoes Men's 5432 8 in. Steel Toe Work Boot",
-    tagline: "Ren's pick: Red Wing bloodline, GORE-TEX waterproofing, insulated. The boot that outlasts the job.",
-    price: "Add to cart to check price",
-    img: "assets/aff-redwing-steetoe.jpg",
-    url: "https://www.amazon.com/dp/B0016PACT2?tag=rendelivers-20"
+    name: "Carhartt Footwear CMW8200 8-Inch Bison Waterproof Work Boot",
+    tagline: "Ren's pick: 8-inch bison leather, waterproof, built Carhartt-tough. The boot that outlasts the job.",
+    price: "$149.99",
+    img: "https://m.media-amazon.com/images/I/61zLQsa1TrL._AC_US1400_.jpg",
+    url: "https://www.amazon.com/dp/B007D1XKEM?tag=rendelivers-20"
   },
   {
     id: "aff-apparel-boot-thorogood",
