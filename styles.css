@@ -421,9 +421,11 @@ section h2 {
 .book-spotlight img { width: 110px; border-radius: 6px; flex: none; }
 .book-spotlight h2 { font-size: 1.2rem; margin: 0 0 8px; }
 .book-spotlight p { margin: 0 0 10px; color: rgba(255,255,255,0.88); }
-.book-spotlight-links { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+.book-spotlight-links { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: center; }
 .book-spotlight-links a { font-weight: 700; white-space: nowrap; }
-.book-buy {
+.book-buy,
+.book-spotlight-links a[href*="B0HNGCCX2Q"],
+.book-spotlight-links a[href*="B0HLYYD6KJ"] {
   display: inline-block;
   padding: 9px 14px;
   margin-right: 12px;
@@ -435,7 +437,9 @@ section h2 {
 @media (max-width: 560px) {
   .book-spotlight { flex-direction: column; text-align: center; }
   .book-spotlight-links { justify-content: center; }
-  .book-buy { margin-right: 0; }
+  .book-buy,
+  .book-spotlight-links a[href*="B0HNGCCX2Q"],
+  .book-spotlight-links a[href*="B0HLYYD6KJ"] { margin-right: 0; }
 }
 
 /* compact "Shop by Trade" strip under the main category grid */
