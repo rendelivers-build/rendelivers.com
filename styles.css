@@ -571,8 +571,11 @@ section h2 {
   .card-featured .card-img-link img { aspect-ratio: auto; height: 100%; }
 }
 
-.legal-row { margin-bottom: 16px; }
-.legal-row a { color: var(--muted); text-decoration: none; font-size: 0.85rem; }
+.legal-row { margin-bottom: 16px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; }
+.legal-row a { color: var(--muted); text-decoration: none; font-size: 0.85rem; white-space: nowrap; }
+
+/* separator-joined link rows (e.g. catalog "Jump to:") — links never split mid-phrase */
+.jump-links a { white-space: nowrap; }
 .legal-sep { color: var(--muted); margin: 0 8px; font-size: 0.85rem; }
 
 /* ---------- Top nav ---------- */
